@@ -79,3 +79,7 @@ MIT Lisansı altında dağıtılmaktadır. Daha fazla bilgi için `LICENSE` dosy
 <p align="right">
   <i>Profesyonel sinyal bütünlüğü ve vokal netliği için tasarlandı.</i>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
